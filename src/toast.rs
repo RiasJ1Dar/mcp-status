@@ -51,7 +51,7 @@ impl ToastGate {
 fn show(title: &str, body: &str) {
     #[cfg(windows)]
     {
-        use winrt_notification::Toast;
+        use tauri_winrt_notification::Toast;
         let _ = Toast::new(Toast::POWERSHELL_APP_ID)
             .title(title)
             .text1(body)

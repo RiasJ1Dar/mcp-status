@@ -21,7 +21,7 @@ sysinfo = { version = "0.33", default-features = false, features = ["system"] }
 winreg = "0.55"
 tray-icon = "0.19"
 tao = "0.30"
-winrt-notification = "0.5"
+tauri-winrt-notification = "0.8"
 
 [profile.release]
 lto = true
